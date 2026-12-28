@@ -1,41 +1,78 @@
-doc "Awesome Name" {
+doc "Awesome Drone Laws by Country" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources, databases, and official sources on drone laws, regulations, and UAV/UAS policies around the world.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Understanding drone laws is essential for safe and legal operations, especially for hobbyists, professionals, and researchers flying across borders. This list compiles reliable country-specific legal resources, licensing guides, and aviation authority links.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Global Aggregators" {
+    | - [UAV Coach Drone Laws Database](https://uavcoach.com/drone-laws/) – Easy-to-read summaries of drone laws by country.
+    | - [Drone Laws by Country (DroneTraveler)](https://www.dronetraveller.com/) – Visual guide with regulations, travel restrictions, and more.
+    | - [DJI FlySafe GEO Zone Map](https://www.dji.com/flysafe/geo-map) – Flight restrictions by region for DJI users.
+    | - [ICAO – UAS Toolkit](https://www.icao.int/safety/UA/Pages/default.aspx) – International Civil Aviation Organization’s drone regulation resources.
+    | - [Wikipedia – UAV Regulations](https://en.wikipedia.org/wiki/Regulation_of_unmanned_aerial_vehicles) – Summary of legal status by country.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Africa" {
+    | - **Kenya** – [Kenya Civil Aviation Authority (KCAA)](https://www.kcaa.or.ke/) – Drone licensing and regulations.
+    | - **South Africa** – [South African Civil Aviation Authority](https://www.caa.co.za/) – Remotely Piloted Aircraft Systems (RPAS) framework.
+    | - **Nigeria** – [Nigerian Civil Aviation Authority](https://ncaa.gov.ng/) – UAS licensing and approval information.
+  }
+
+  section "Asia" {
+    | - **India** – [DigitalSky Platform](https://digitalsky.dgca.gov.in/) – Drone registration and permissions.
+    | - **China** – [Civil Aviation Administration of China (CAAC)](http://www.caac.gov.cn/) – UAV policies and airspace restrictions.
+    | - **Japan** – [Japan Civil Aviation Bureau (JCAB)](https://www.mlit.go.jp/en/koku/drone.html) – Flying zones, permits, and penalties.
+    | - **Singapore** – [Civil Aviation Authority of Singapore (CAAS)](https://www.caas.gov.sg/) – Requirements for recreational and commercial use.
+  }
+
+  section "Europe" {
+    | - **European Union (EASA)** – [European Union Aviation Safety Agency (EASA)](https://www.easa.europa.eu/domains/civil-drones-rpas) – Unified rules for EU member states.
+    | - **United Kingdom** – [UK Civil Aviation Authority (CAA)](https://www.caa.co.uk/drones/) – Registration and operator ID requirements.
+    | - **Germany** – [Luftfahrt-Bundesamt (LBA)](https://www.lba.de/) – National implementation of EU drone laws.
+    | - **France** – [Direction Générale de l'Aviation Civile (DGAC)](https://www.ecologie.gouv.fr/drones-loisir-et-professionnels) – French drone laws.
+    | - **Italy** – [ENAC – Italian Civil Aviation Authority](https://www.enac.gov.it/) – Licensing and no-fly zones.
+  }
+
+  section "North America" {
+    | - **United States** – [FAA – UAS Regulations](https://www.faa.gov/uas) – Registration, Remote ID, airspace rules.
+    | - **Canada** – [Transport Canada Drone Safety](https://tc.canada.ca/en/aviation/drone-safety) – Drone pilot certificate and safety guidelines.
+    | - **Mexico** – [Agencia Federal de Aviación Civil (AFAC)](https://www.gob.mx/afac) – UAV policies and weight classifications.
+  }
+
+  section "Oceania" {
+    | - **Australia** – [Civil Aviation Safety Authority (CASA)](https://www.casa.gov.au/drones) – Drone rules and safety apps.
+    | - **New Zealand** – [Civil Aviation Authority of New Zealand](https://www.aviation.govt.nz/drones/) – Recreational and commercial drone rules.
+  }
+
+  section "South America" {
+    | - **Brazil** – [ANAC – Agência Nacional de Aviação Civil](https://www.anac.gov.br/) – Drone registration and operating guidelines.
+    | - **Argentina** – [Administración Nacional de Aviación Civil (ANAC)](https://www.argentina.gob.ar/anac) – UAV use and registration laws.
+    | - **Colombia** – [Unidad Administrativa Especial de Aeronáutica Civil](https://www.aerocivil.gov.co/) – Drone use for photography and mapping.
+  }
+
+  section "Additional Resources" {
+    | - [No Fly Drones – UK Map](https://www.noflydrones.co.uk/) – Visual no-fly zones in the UK.
+    | - [Airmap](https://airmap.com/) – Airspace maps and drone flight planning tools.
+    | - [OpenSky Network](https://opensky-network.org/) – Real-time air traffic data and airspace surveillance.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Drones](https://github.com/brandonhimpfen/awesome-drones)
+    | - [Awesome Open-Source Drone Firmware](https://github.com/brandonhimpfen/awesome-open-source-drone-firmware)
+    | - [Awesome UAV Collision Avoidance Systems](https://github.com/brandonhimpfen/awesome-uav-collision-avoidance-systems)
+    | - [Awesome Flight Log Analysis](https://github.com/brandonhimpfen/awesome-flight-log-analysis)
   }
 
   section "Contribute" {
@@ -45,17 +82,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
